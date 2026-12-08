@@ -1,6 +1,8 @@
 # Plague Tower: Spell Defense Privacy Policy
 
-Effective December 3, 2026. This policy covers version 1.0.0 distributed through Huawei AppGallery and RuStore.
+Effective December 3, 2026. This policy covers versions 1.0.0 and 1.0.1 distributed through Huawei AppGallery and RuStore.
+
+[Version 1.1.0 privacy policy (English / Русский / 简体中文)](1.1.0.html)
 
 ## English
 
@@ -16,7 +18,7 @@ For questions about this policy, contact the publisher through GitHub. Please ke
 
 ## Русский
 
-Действует с 3 декабря 2026 года для версии 1.0.0 в Huawei AppGallery и RuStore.
+Действует с 3 декабря 2026 года для версий 1.0.0 и 1.0.1 в Huawei AppGallery и RuStore.
 
 Игра работает без интернета и регистрации. У неё нет разрешения на доступ к интернету, рекламы, аналитики, отслеживания и встроенных покупок. Разработчик не собирает и не получает персональные данные через игру.
 
@@ -26,7 +28,7 @@ For questions about this policy, contact the publisher through GitHub. Please ke
 
 ## 简体中文
 
-本政策自 2026 年 12 月 3 日起生效，适用于华为 AppGallery 和 RuStore 的 1.0.0 版本。
+本政策自 2026 年 12 月 3 日起生效，适用于华为 AppGallery 和 RuStore 的 1.0.0 和 1.0.1 版本。
 
 游戏支持离线游玩，无需注册。游戏没有联网权限，也没有广告、追踪、分析或应用内购买。开发者不会通过游戏收集或接收个人数据。
 
